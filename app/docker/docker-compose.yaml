@@ -1,0 +1,8 @@
+version: "3"
+services:
+  ncm-api:
+    image: moefurina/ncm-api
+    container_name: ncm-api
+    ports:
+      - "${netease_port}:3000"
+    restart: unless-stopped

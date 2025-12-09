@@ -1,0 +1,38 @@
+{
+    "docker-project":
+    {
+        "projects":
+        [
+            {
+                "name": "netease",
+                "path": "docker"
+            }
+        ]
+    },
+    "data-share":
+    {
+        "shares":
+        [
+            {
+                "name": "netease",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-netease"
+                    ]
+                }
+            },
+            {
+                "name": "netease/data",
+                "permission":
+                {
+                    "rw":
+                    [
+                        "docker-netease"
+                    ]
+                }
+            }
+        ]
+    }
+}

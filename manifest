@@ -1,0 +1,9 @@
+appname      = netease
+version      = 1.0.0
+display_name = 网易云API
+desc         = 本项目为网易云音乐第三方 Node.js API，基于社区停更的原版 API 持续维护和升级，支持丰富的音乐相关接口，适合自建服务、二次开发和多平台部署
+arch         = x86_64
+source       = thirdparty
+maintainer   = NeteaseCloudMusicApiEnhanced
+maintainer_url = https://github.com/NeteaseCloudMusicApiEnhanced/api-enhanced
+distributor  = UCKET
