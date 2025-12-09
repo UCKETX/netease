@@ -6,7 +6,7 @@
                 "type": "text",
                 "field": "netease_port",
                 "label": "请输入API端口",
-                "initValue": "18142",
+                "initValue": "23236",
                 "rules": [
                     {
                         "required": true,
